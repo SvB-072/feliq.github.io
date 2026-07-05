@@ -3,120 +3,175 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Klubbi</title>
+<title>Privacyverklaring — Klubbi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --moss-deep: #1f3f2d;
+    --moss: #1f3f2d;
     --cream: #fdfaf3;
+    --cream-warm: #f6f1e7;
     --terracotta: #c85a3c;
+    --ink: #1a1814;
     --ink-soft: #4a443a;
+    --ink-faint: #8a8275;
+    --line: #e3dccb;
   }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  body {
-    background: var(--cream);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    color: var(--ink-soft);
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 32px;
-    text-align: center;
-  }
-
-  .logo {
-    font-family: Georgia, serif;
-    font-weight: 700;
-    font-size: 40px;
-    color: var(--moss-deep);
-    margin-bottom: 12px;
-  }
-
-  .logo .dot { color: var(--terracotta); }
-
-  p {
-    font-size: 15px;
-    margin-bottom: 24px;
-    max-width: 320px;
-    line-height: 1.5;
-  }
-
-  a.store-link {
-    display: inline-block;
-    background: var(--moss-deep);
-    color: var(--cream);
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
-    padding: 14px 28px;
-    border-radius: 12px;
-  }
-
-  .spinner {
-    width: 22px;
-    height: 22px;
-    border: 3px solid #e3dccb;
-    border-top-color: var(--moss-deep);
-    border-radius: 50%;
-    animation: spin 0.8s linear infinite;
-    margin-bottom: 20px;
-  }
-
-  @keyframes spin {
-    to { transform: rotate(360deg); }
-  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--cream); font-family: "DM Sans", system-ui, sans-serif; color: var(--ink); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .header { background: var(--moss); padding: 48px 24px 40px; text-align: center; }
+  .logo { font-family: "Fraunces", serif; font-weight: 700; font-size: 36px; color: var(--cream); letter-spacing: -0.02em; display: inline-block; margin-bottom: 16px; }
+  .logo span { color: var(--terracotta); }
+  .header-title { font-family: "Fraunces", serif; font-weight: 400; font-style: italic; font-size: 18px; color: rgba(253,250,243,0.75); }
+  .header-date { font-size: 12px; color: rgba(253,250,243,0.5); margin-top: 8px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .container { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  .intro { background: var(--cream-warm); border-left: 3px solid var(--terracotta); border-radius: 0 12px 12px 0; padding: 20px 24px; margin-bottom: 48px; font-size: 15px; color: var(--ink-soft); line-height: 1.6; }
+  .section { margin-bottom: 40px; }
+  .section-num { font-family: "Fraunces", serif; font-style: italic; font-size: 13px; color: var(--terracotta); font-weight: 400; letter-spacing: 0.04em; display: block; margin-bottom: 6px; }
+  h2 { font-family: "Fraunces", serif; font-weight: 600; font-size: 22px; color: var(--moss); letter-spacing: -0.01em; margin-bottom: 14px; line-height: 1.25; }
+  p { font-size: 15px; color: var(--ink-soft); margin-bottom: 12px; }
+  p:last-child { margin-bottom: 0; }
+  ul { list-style: none; margin: 12px 0; }
+  ul li { font-size: 15px; color: var(--ink-soft); padding: 8px 0 8px 20px; position: relative; border-bottom: 1px solid var(--line); }
+  ul li:last-child { border-bottom: none; }
+  ul li::before { content: '→'; position: absolute; left: 0; color: var(--terracotta); font-weight: 600; font-size: 12px; top: 10px; }
+  .divider { border: none; border-top: 1px solid var(--line); margin: 40px 0; }
+  .highlight { background: var(--cream-warm); border-radius: 12px; padding: 18px 20px; margin: 16px 0; }
+  .highlight p { margin: 0; font-size: 14px; line-height: 1.8; }
+  strong { color: var(--ink); font-weight: 600; }
+  .contact-block { background: var(--moss); border-radius: 16px; padding: 28px; margin-top: 48px; }
+  .contact-block h2 { color: var(--cream); margin-bottom: 10px; }
+  .contact-block p { color: rgba(253,250,243,0.75); font-size: 14px; }
+  .contact-block a { color: var(--terracotta); text-decoration: none; font-weight: 600; }
+  .placeholder { background: rgba(200,90,60,0.12); border: 1px dashed var(--terracotta); border-radius: 6px; padding: 2px 8px; font-size: 13px; color: var(--terracotta); font-weight: 600; }
+  .footer { text-align: center; padding: 32px 24px; font-size: 12px; color: var(--ink-faint); border-top: 1px solid var(--line); margin-top: 48px; }
+  @media (max-width: 600px) { .header { padding: 36px 20px 32px; } .container { padding: 32px 20px 60px; } h2 { font-size: 19px; } }
 </style>
 </head>
 <body>
-
-  <div class="logo">klubbi<span class="dot">.</span></div>
-
-  <div class="spinner" id="spinner"></div>
-  <p id="message">Je wordt doorgestuurd naar de juiste store&hellip;</p>
-
-  <a class="store-link" id="fallback-link" href="https://play.google.com/store/apps/details?id=com.feliq.klubbi" style="display: none;">
-    Open in Play Store
-  </a>
-
-  <script>
-    // Store-URL's per platform. Zodra de iOS-app live is: vul de App Store-URL
-    // hieronder in — de rest van deze pagina en de link in de gedeelde
-    // wedstrijdkaart hoeven dan niet te veranderen.
-    var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.feliq.klubbi';
-    var APP_STORE_URL = null; // bijv. 'https://apps.apple.com/app/id0000000000' zodra beschikbaar
-
-    var ua = navigator.userAgent || navigator.vendor || window.opera;
-    var isIOS = /iPad|iPhone|iPod/.test(ua) && !window.MSStream;
-    var isAndroid = /Android/.test(ua);
-
-    var targetUrl = PLAY_STORE_URL;
-    var targetLabel = 'Open in Play Store';
-
-    if (isIOS) {
-      if (APP_STORE_URL) {
-        targetUrl = APP_STORE_URL;
-        targetLabel = 'Open in App Store';
-      } else {
-        // iOS-app bestaat nog niet: geen automatische redirect, duidelijke boodschap tonen.
-        document.getElementById('spinner').style.display = 'none';
-        document.getElementById('message').textContent =
-          'Klubbi is momenteel alleen beschikbaar voor Android. Een iOS-versie volgt later.';
-      }
-    }
-
-    if (!isIOS || APP_STORE_URL) {
-      document.getElementById('fallback-link').href = targetUrl;
-      document.getElementById('fallback-link').textContent = targetLabel;
-      document.getElementById('fallback-link').style.display = 'inline-block';
-
-      setTimeout(function () {
-        window.location.href = targetUrl;
-      }, 1200);
-    }
-  </script>
-
+<header class="header">
+  <div class="logo">klubbi<span>.</span></div>
+  <div class="header-title">Privacyverklaring</div>
+  <div class="header-date">Versie 1.0 — juni 2026</div>
+</header>
+<div class="container">
+  <div class="intro">
+    Klubbi is een app voor jeugdsportteams. We nemen privacy serieus, zeker omdat onze gebruikers ook minderjarigen zijn. In deze verklaring leggen we uit welke gegevens we verzamelen, waarom, en wat je rechten zijn.
+  </div>
+  <div class="section">
+    <span class="section-num">01.</span>
+    <h2>Wie is verantwoordelijk?</h2>
+    <p>Klubbi is een product van <strong>Feliq</strong>, een eenmanszaak naar Nederlands recht.</p>
+    <div class="highlight">
+      <p>
+        <strong>Handelsnaam:</strong> Feliq<br>
+        <strong>KVK-nummer:</strong> <span class="placeholder">IN TE VULLEN NA 24 JULI</span><br>
+        <strong>Vestigingsadres:</strong> <span class="placeholder">IN TE VULLEN NA 24 JULI</span><br>
+        <strong>E-mail:</strong> svan_beek@hotmail.com
+      </p>
+    </div>
+  </div>
+  <hr class="divider">
+  <div class="section">
+    <span class="section-num">02.</span>
+    <h2>Welke gegevens verzamelen we?</h2>
+    <p>We verzamelen alleen gegevens die nodig zijn voor het functioneren van de app:</p>
+    <ul>
+      <li><strong>Accountgegevens</strong> — e-mailadres en zelfgekozen weergavenaam bij registratie</li>
+      <li><strong>Profielfoto</strong> — optioneel, door de gebruiker zelf geüpload</li>
+      <li><strong>Teaminhoud</strong> — wedstrijdgegevens, scores, momenten, foto's en reacties die gebruikers zelf toevoegen</li>
+      <li><strong>Push-notificatietoken</strong> — een apparaattoken voor pushmeldingen, alleen met toestemming</li>
+      <li><strong>Gebruiksgegevens</strong> — basisgegevens over appgebruik via onze backendprovider Supabase</li>
+    </ul>
+    <p>We verzamelen geen locatiedata, geen betalingsgegevens en geen advertentieprofielen.</p>
+  </div>
+  <hr class="divider">
+  <div class="section">
+    <span class="section-num">03.</span>
+    <h2>Waarom verzamelen we deze gegevens?</h2>
+    <ul>
+      <li><strong>Accountbeheer</strong> — om je te laten inloggen en je team te herkennen</li>
+      <li><strong>Teamfunctionaliteit</strong> — om wedstrijden, momenten en reacties aan de juiste teamleden te tonen</li>
+      <li><strong>Pushmeldingen</strong> — om je op de hoogte te stellen van doelpunten, wedstrijdstart en nieuwe momenten, alleen met toestemming</li>
+      <li><strong>Veiligheid en betrouwbaarheid</strong> — om misbruik te voorkomen en de app stabiel te houden</li>
+    </ul>
+    <p>De wettelijke grondslag is <strong>uitvoering van een overeenkomst</strong> (artikel 6 lid 1b AVG) voor de kernfunctionaliteit, en <strong>toestemming</strong> (artikel 6 lid 1a AVG) voor pushmeldingen.</p>
+  </div>
+  <hr class="divider">
+  <div class="section">
+    <span class="section-num">04.</span>
+    <h2>Minderjarigen</h2>
+    <p>Klubbi is bestemd voor jeugdsportteams. Spelers kunnen minderjarig zijn. We hanteren de volgende regels:</p>
+    <ul>
+      <li>Kinderen onder de 16 jaar mogen alleen deelnemen met toestemming van een ouder of wettelijk voogd</li>
+      <li>De coach beheert de toegang tot het team en is verantwoordelijk voor het uitnodigen van teamleden</li>
+      <li>Foto's van minderjarigen worden alleen gedeeld binnen de afgesloten teamomgeving — niet openbaar</li>
+      <li>Ouders kunnen te allen tijde vragen om verwijdering van gegevens van hun kind via het contactadres onderaan</li>
+    </ul>
+    <p>We verkopen geen gegevens van minderjarigen en gebruiken die niet voor advertentiedoeleinden.</p>
+  </div>
+  <hr class="divider">
+  <div class="section">
+    <span class="section-num">05.</span>
+    <h2>Met wie delen we gegevens?</h2>
+    <p>We delen gegevens alleen met dienstverleners die noodzakelijk zijn voor de werking van Klubbi:</p>
+    <ul>
+      <li><strong>Supabase</strong> — database, authenticatie en bestandsopslag (servers in de EU)</li>
+      <li><strong>Expo / Expo Push</strong> — voor het afleveren van pushmeldingen</li>
+      <li><strong>Google Firebase</strong> — voor het distribueren van de Android-app aan testers</li>
+    </ul>
+    <p>We verkopen geen gegevens aan derden. We gebruiken geen advertentienetwerken.</p>
+  </div>
+  <hr class="divider">
+  <div class="section">
+    <span class="section-num">06.</span>
+    <h2>Hoe lang bewaren we gegevens?</h2>
+    <ul>
+      <li>Accountgegevens worden bewaard zolang je account actief is</li>
+      <li>Na het verwijderen van je account worden je gegevens binnen 30 dagen verwijderd</li>
+      <li>Teaminhoud van een coach die zijn account verwijdert, wordt meegewist inclusief alle wedstrijden, momenten en foto's</li>
+      <li>Push-notificatietokens worden verwijderd bij accountverwijdering</li>
+    </ul>
+  </div>
+  <hr class="divider">
+  <div class="section">
+    <span class="section-num">07.</span>
+    <h2>Jouw rechten</h2>
+    <p>Op grond van de AVG heb je de volgende rechten:</p>
+    <ul>
+      <li><strong>Inzage</strong> — je kunt opvragen welke gegevens we van je hebben</li>
+      <li><strong>Correctie</strong> — je kunt onjuiste gegevens laten aanpassen</li>
+      <li><strong>Verwijdering</strong> — je kunt je account en alle bijbehorende gegevens verwijderen via de app onder Mij → Account verwijderen</li>
+      <li><strong>Bezwaar</strong> — je kunt bezwaar maken tegen bepaalde vormen van verwerking</li>
+      <li><strong>Gegevensoverdraagbaarheid</strong> — je kunt een kopie van je gegevens opvragen</li>
+      <li><strong>Klacht indienen</strong> — je kunt een klacht indienen bij de Autoriteit Persoonsgegevens via autoriteitpersoonsgegevens.nl</li>
+    </ul>
+  </div>
+  <hr class="divider">
+  <div class="section">
+    <span class="section-num">08.</span>
+    <h2>Beveiliging</h2>
+    <ul>
+      <li>Versleutelde verbindingen (HTTPS/TLS) voor al het dataverkeer</li>
+      <li>Row Level Security op alle databasetabellen — gebruikers zien alleen data van hun eigen team</li>
+      <li>Wachtwoorden worden nooit in leesbare vorm opgeslagen</li>
+      <li>Toegang tot de backend is beperkt tot de beheerder</li>
+    </ul>
+  </div>
+  <hr class="divider">
+  <div class="section">
+    <span class="section-num">09.</span>
+    <h2>Wijzigingen</h2>
+    <p>We kunnen deze privacyverklaring aanpassen als de app of wetgeving verandert. Bij ingrijpende wijzigingen informeren we je via een melding in de app. De datum bovenaan geeft aan wanneer de verklaring voor het laatst is bijgewerkt.</p>
+  </div>
+  <div class="contact-block">
+    <h2>Vragen of verzoeken?</h2>
+    <p>Neem contact op via svan_beek@hotmail.com. We reageren binnen 5 werkdagen.</p>
+  </div>
+</div>
+<div class="footer">
+  Klubbi — een product van Feliq &nbsp;·&nbsp; Versie 1.0, juni 2026
+</div>
 </body>
 </html>
